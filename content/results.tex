@@ -2194,5 +2194,78 @@ Nicht allen Design Requirements (siehe Tabelle \ref{tab:design-requirements}) ko
 \section{Demonstration}
 \label{Ergebnisse_Phase_vier}
 
+Nachfolgend wird der entwickelte Prototyp anhand des vorgesehenen Nutzungsablaufs vorgestellt. Dieser gliedert sich in das Onboarding vor Fahrtantritt und die anschließende Fahrt im Simulator. Aufbau und Ablauf der Simulatorfahrt sind in Kapitel \ref{sec:Methodik_Phase_vier} beschrieben, die zugrunde liegenden Design Features in Tabelle \ref{tab:design_features}.
+
+\subsection{Onboarding vor Fahrtantritt}
+\label{subsec:Demonstration_Onboarding}
+
+Abbildung \ref{fig:Demo_Onboarding} zeigt die zentralen Ansichten der App. Ausgangspunkt ist ein Startbildschirm, der einem Fahrzeug-Informationssystem nachempfunden ist und das Onboarding als eigene Kachel enthält (a). Von dort gelangen die Nutzer*innen zu einer Übersicht verschiedener Assistenzsysteme (b), von denen im Prototyp ausschließlich der Spurhalteassistent ausgearbeitet wurde. Da dieser Bereich über das Menü jederzeit erreichbar ist, können die Inhalte auch später erneut aufgerufen werden (DF-03).
+
+Für den Spurhalteassistenten stehen ein Lernvideo und eine interaktive Anleitung zur Auswahl (c). Beide Formate bilden gemeinsam die geführte Einführung im Center Display (DF-01). Das Video (d) erläutert die Funktionsweise, die Statusanzeigen, die Bedienung und die Grenzen des Assistenten sowie die verbleibende Verantwortung der fahrzeugführenden Person (siehe Anhang \ref{sec:skript_video}). Die Anleitung vermittelt die sicherheitsrelevanten Kerninhalte in 13 aufeinanderfolgenden Schritten, die jeweils aus einer Abbildung und einem kurzen Text bestehen. Eine Fortschrittsanzeige gibt Auskunft über den aktuellen Schritt. Ein vollständiger Durchlauf (DF-02) wurde technisch nicht erzwungen. Die Versuchsleitung achtete jedoch darauf, dass mindestens eines der beiden Formate vollständig angesehen wurde (siehe Kapitel \ref{subsec:Gestaltung_Onboarding}). Zur Erläuterung der manuellen Deaktivierung wird ein Lenkrad dargestellt, auf dem die zugehörige X-Taste gekennzeichnet ist (e). Auf diese Weise lässt sich die Information dem Bedienelement im Fahrzeug zuordnen (DF-06).
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/Onboarding_Dashboard.jpg}
+        \caption{Startbildschirm}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/Onboarding_Auswahl.jpg}
+        \caption{Übersicht der Assistenzsysteme}
+    \end{subfigure}
+
+    \medskip
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/Onboarding_Auswahl_zwei.jpg}
+        \caption{Auswahl des Formats}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/Onboarding_Video.jpg}
+        \caption{Lernvideo}
+    \end{subfigure}
+
+    \medskip
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/Onboarding_Anleitung.jpg}
+        \caption{Interaktive Anleitung}
+    \end{subfigure}
+    \caption{Ansichten des In-Car-Onboardings auf dem Tablet}
+    \label{fig:Demo_Onboarding}
+    \medskip
+    {\footnotesize Quelle: Eigene Darstellung}
+\end{figure}
+
+\subsection{Status- und Grenzinformationen während der Fahrt}
+\label{subsec:Demonstration_Fahrt}
+
+Während der Fahrt informiert das Kombiinstrument fortlaufend über den Zustand des Spurhalteassistenten (DF-04). Unterhalb von 60 km/h erscheint das Symbol grau, bei aktivem Assistenten grün. Greift der Assistent in die Lenkung ein, färbt sich die Linie auf der betroffenen Seite rot. Bei gesetztem Blinker wird die Linie auf der entsprechenden Seite grau dargestellt. Sämtliche Zustände des Symbols sind in der gedruckten Anleitung in Anhang \ref{sec:gedruckte_anleitung} abgebildet.
+
+Abbildung \ref{fig:Demo_Fahrt} zeigt drei Situationen der Simulatorfahrt aus der Perspektive der Teilnehmenden. Zunächst ist der Assistent bei trockener Fahrbahn aktiv (a). Überschreitet die Straßennässe den festgelegten Schwellenwert, schaltet er sich ab. Im Kombiinstrument erscheint daraufhin der gelbe Hinweis „Achtung! Spurhalteassistent deaktiviert.“, begleitet von einem Warnton (b). Symbol und kurze Textinformation machen somit auf die erreichte Systemgrenze aufmerksam (DF-05). Im Tunnel wird der Assistent wieder aktiv, der Hinweis erlischt und das Symbol wird erneut grün dargestellt (c). Das Symbol entspricht in allen Situationen der im Onboarding verwendeten Darstellung (DF-07).
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/LKA_aktiv.png}
+        \caption{Assistent aktiv bei trockener Fahrbahn}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/LKA_deaktiviert.png}
+        \caption{Assistent bei starkem Regen deaktiviert}
+    \end{subfigure}
+
+    \medskip
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{images/results/LKA_Tunnel.png}
+        \caption{Assistent im Tunnel wieder aktiv}
+    \end{subfigure}
+    \caption{Fahransicht des Simulators in drei Situationen}
+    \label{fig:Demo_Fahrt}
+    \medskip
+    {\footnotesize Quelle: Eigene Darstellung}
+\end{figure}
+
 \section{Evaluation}
 \label{Ergebnisse_Phase_fünf}
